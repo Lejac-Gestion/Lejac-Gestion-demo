@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Variedades Lejac · Gestión Operativa</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-on-surface": "#eff1f3",
+            "on-tertiary-container": "#ffddbf",
+            "primary-fixed": "#ffdadb",
+            "on-surface": "#191c1e",
+            "error": "#ba1a1a",
+            "surface": "#f7f9fb",
+            "primary-fixed-dim": "#ffb2b8",
+            "outline-variant": "#e4bdbf",
+            "surface-container-low": "#f2f4f6",
+            "on-secondary-container": "#006f6b",
+            "surface-container-highest": "#e0e3e5",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e6e8ea",
+            "secondary-fixed-dim": "#5ad9d3",
+            "inverse-surface": "#2d3133",
+            "on-error-container": "#93000a",
+            "surface-bright": "#f7f9fb",
+            "on-primary-fixed-variant": "#91002c",
+            "on-secondary-fixed": "#00201e",
+            "on-error": "#ffffff",
+            "on-secondary": "#ffffff",
+            "primary-container": "#c71142",
+            "primary": "#9d0030",
+            "on-surface-variant": "#5b4041",
+            "on-secondary-fixed-variant": "#00504d",
+            "surface-variant": "#e0e3e5",
+            "secondary-fixed": "#7af6ef",
+            "on-primary-container": "#ffdadc",
+            "on-background": "#191c1e",
+            "surface-tint": "#bd023c",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#935700",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed": "#2c1600",
+            "secondary": "#006a66",
+            "tertiary-fixed": "#ffdcbd",
+            "on-primary-fixed": "#40000e",
+            "tertiary": "#724200",
+            "background": "#f7f9fb",
+            "inverse-primary": "#ffb2b8",
+            "outline": "#8f6f71",
+            "tertiary-fixed-dim": "#ffb86e",
+            "surface-container": "#eceef0",
+            "secondary-container": "#77f3ec",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-fixed-variant": "#693c00",
+            "surface-dim": "#d8dadc"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.25rem",
+            "margin": "2rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": [
+              "Plus Jakarta Sans"
+            ],
+            "price-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "price-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "body-md": [
+              "Inter"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm": [
+              "Inter"
+            ],
+            "body-lg": [
+              "Inter"
+            ],
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "label-md": [
+              "Inter"
+            ],
+            "label-sm": [
+              "Inter"
+            ],
+            "sku-mono": [
+              "JetBrains Mono"
+            ]
+          },
+          "fontSize": {
+            "headline-lg-mobile": [
+              "26px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "price-md": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-lg": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "price-lg": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-sm": [
+              "18px",
+              {
+                "lineHeight": "26px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "sku-mono": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "500"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+<link rel="icon" type="image/png" href="../assets/favicon.png"/>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- Top Navbar -->
+<header class="sticky top-0 z-30 w-full h-16 bg-surface-container-lowest border-b border-surface-variant">
+<div class="flex justify-between items-center w-full max-w-[1440px] mx-auto px-4 md:px-8 h-16 gap-4">
+<!-- Left: Brand & Branch Selector -->
+<div class="flex items-center gap-4 min-w-0">
+<a class="inline-flex items-center gap-2.5 shrink-0 group" href="#" title="Variedades Lejac · Comayagua">
+  <img src="../assets/logo-isotipo.png" alt="Variedades Lejac" class="h-10 w-auto object-contain transition-transform group-hover:scale-105"/>
+  <div class="flex flex-col leading-none">
+    <img src="../assets/logo-nombre.png" alt="Lejac" class="h-5 w-auto object-contain"/>
+    <span class="text-[9.5px] font-bold tracking-[0.18em] text-[#0B7A75] uppercase mt-0.5">Variedades</span>
+  </div>
+</a>
+<div class="hidden sm:block h-5 w-px bg-surface-variant"></div>
+<div class="relative hidden sm:flex items-center">
+<select aria-label="Selector de tienda en Comayagua" class="appearance-none bg-surface-container-lowest border border-surface-variant rounded-lg pl-3 pr-8 py-1.5 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary cursor-pointer">
+<option value="Tienda 01" selected>Comayagua - Tienda 01 Principal</option>
+<option value="Tienda 02">Comayagua - Tienda 02</option>
+<option value="Tienda 03">Comayagua - Tienda 03</option>
+<option value="Tienda 04">Comayagua - Tienda 04</option>
+<option value="Tienda 05">Comayagua - Tienda 05</option>
+</select>
+<span class="material-symbols-outlined text-on-surface-variant pointer-events-none absolute right-2 text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Right: Sync Badge, Notifications, Role Pill -->
+<div class="flex items-center gap-3">
+<div class="hidden md:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container/40 border border-secondary/20">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-secondary-container">Sincronizado · Offline listo</span>
+</div>
+<button aria-label="Notificaciones" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="absolute top-1 right-1 inline-flex items-center justify-center px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm leading-none">
+            (2)
+          </span>
+</button>
+<div class="flex items-center gap-2 pl-2 border-l border-surface-variant">
+<span class="px-3 py-1 rounded-full bg-surface-container-low border border-surface-variant font-label-md text-label-md text-on-surface">
+            Vendedor PDV
+          </span>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 w-full max-w-[1440px] mx-auto px-4 md:px-8 py-space-lg">
+<!-- Main Header Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-space-lg">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Gestión Operativa</h1>
+<div class="flex flex-wrap items-center gap-3">
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest border border-surface-variant font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">upload_file</span>
+<span>Importar Excel</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest border border-surface-variant font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Exportar Facturación (.xlsx)</span>
+</button>
+</div>
+</div>
+<!-- Segmented Control Rail -->
+<div class="mb-space-md overflow-x-auto">
+<div class="inline-flex items-center bg-surface-container-low rounded-lg p-1 gap-1 min-w-max" role="tablist">
+<button aria-selected="true" class="segment-tab px-4 py-2 rounded-md bg-surface-container-lowest shadow-sm font-label-lg text-label-lg text-on-surface transition-all" role="tab" type="button">
+          Pedidos (6)
+        </button>
+<button aria-selected="false" class="segment-tab px-4 py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" role="tab" type="button">
+          Inventario PDV (1,240)
+        </button>
+<button aria-selected="false" class="segment-tab px-4 py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" role="tab" type="button">
+          Inventario 5 Tiendas (1,240)
+        </button>
+<button aria-selected="false" class="segment-tab px-4 py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" role="tab" type="button">
+          Traspasos (2)
+        </button>
+<button aria-selected="false" class="segment-tab px-4 py-2 rounded-md font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-all" role="tab" type="button">
+          Clientes (48)
+        </button>
+</div>
+</div>
+<!-- Sub-filter Pills -->
+<div class="flex flex-wrap items-center gap-2 mb-space-lg">
+<button class="filter-pill px-3.5 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-colors" type="button">
+        Todos (6)
+      </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-surface-variant text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+        Por aprobar (2)
+      </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-surface-variant text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+        Esperando depósito (2)
+      </button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-surface-variant text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-colors" type="button">
+        En bodega (2)
+      </button>
+</div>
+<!-- Main Content Split: Left 65% / Right 35% -->
+<div class="flex flex-col lg:flex-row items-start gap-gutter">
+<!-- Left 65%: Orders Table -->
+<section class="w-full lg:w-[65%] bg-surface-container-lowest border border-surface-variant rounded-xl overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-surface-variant">
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant whitespace-nowrap" scope="col">Folio</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant" scope="col">Cliente</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant whitespace-nowrap" scope="col">Ítems</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap" scope="col">Total</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant whitespace-nowrap" scope="col">Estado</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap" scope="col">Acciones</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant">
+<!-- Row 1 -->
+<tr class="order-row bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors cursor-pointer" data-cliente="Comercial Rivera" data-folio="CMY01-00124" data-total="L 2,310.00">
+<td class="py-4 px-4 font-sku-mono text-sku-mono text-on-surface whitespace-nowrap">CMY01-00124</td>
+<td class="py-4 px-4 font-body-md text-body-md font-medium text-on-surface">Comercial Rivera</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">4 ítems</td>
+<td class="py-4 px-4 font-price-md text-price-md text-on-surface text-right tabular-nums whitespace-nowrap">L 2,310.00</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center h-6 px-2.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+                    Esperando depósito
+                  </span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<div class="inline-flex items-center justify-end gap-1">
+<button aria-label="Proforma PDF" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Proforma PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button aria-label="WhatsApp" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-secondary transition-colors" title="WhatsApp" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="order-row bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors cursor-pointer" data-cliente="Distribuidora El Progreso" data-folio="CMY01-00123" data-total="L 4,850.00">
+<td class="py-4 px-4 font-sku-mono text-sku-mono text-on-surface whitespace-nowrap">CMY01-00123</td>
+<td class="py-4 px-4 font-body-md text-body-md font-medium text-on-surface">Distribuidora El Progreso</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">12 ítems</td>
+<td class="py-4 px-4 font-price-md text-price-md text-on-surface text-right tabular-nums whitespace-nowrap">L 4,850.00</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center h-6 px-2.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+                    En alistamiento
+                  </span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<div class="inline-flex items-center justify-end gap-1">
+<button aria-label="Proforma PDF" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Proforma PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button aria-label="WhatsApp" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-secondary transition-colors" title="WhatsApp" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="order-row bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors cursor-pointer" data-cliente="Comercial El Centro · Comayagua" data-folio="CMY01-00122" data-total="L 1,450.00">
+<td class="py-4 px-4 font-sku-mono text-sku-mono text-on-surface whitespace-nowrap">CMY01-00122</td>
+<td class="py-4 px-4 font-body-md text-body-md font-medium text-on-surface">Comercial El Centro · Comayagua</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">3 ítems</td>
+<td class="py-4 px-4 font-price-md text-price-md text-on-surface text-right tabular-nums whitespace-nowrap">L 1,450.00</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center h-6 px-2.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">
+                    Depósito confirmado
+                  </span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<div class="inline-flex items-center justify-end gap-1">
+<button aria-label="Proforma PDF" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Proforma PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button aria-label="WhatsApp" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-secondary transition-colors" title="WhatsApp" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="order-row bg-surface-container-lowest hover:bg-surface-container-low/40 transition-colors cursor-pointer" data-cliente="Distribuidora Comayagua Sur" data-folio="CMY01-00121" data-total="L 3,120.00">
+<td class="py-4 px-4 font-sku-mono text-sku-mono text-on-surface whitespace-nowrap">CMY01-00121</td>
+<td class="py-4 px-4 font-body-md text-body-md font-medium text-on-surface">Distribuidora Comayagua Sur</td>
+<td class="py-4 px-4 font-body-md text-body-md text-on-surface-variant whitespace-nowrap">8 ítems</td>
+<td class="py-4 px-4 font-price-md text-price-md text-on-surface text-right tabular-nums whitespace-nowrap">L 3,120.00</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center h-6 px-2.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+                    Esperando depósito
+                  </span>
+</td>
+<td class="py-4 px-4 text-right whitespace-nowrap">
+<div class="inline-flex items-center justify-end gap-1">
+<button aria-label="Proforma PDF" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" title="Proforma PDF" type="button">
+<span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+</button>
+<button aria-label="WhatsApp" class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-secondary transition-colors" title="WhatsApp" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Right 35%: Elevated Side Panel Card -->
+<aside class="w-full lg:w-[35%] bg-surface-container-lowest border border-surface-variant rounded-xl shadow-md p-space-lg">
+<h2 class="font-headline-sm text-headline-sm text-on-surface pb-4 border-b border-surface-variant" id="panel-title">
+          Confirmar Depósito · CMY01-00124
+        </h2>
+<div class="py-4 space-y-4">
+<!-- Customer -->
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cliente</span>
+<span class="font-label-lg text-label-lg text-on-surface" id="panel-cliente">Comercial Rivera</span>
+</div>
+<!-- Total a verificar -->
+<div class="flex items-baseline justify-between pt-2 border-t border-surface-variant">
+<div>
+<span class="block font-body-sm text-body-sm text-on-surface-variant">Total a verificar</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">(Contado / Sin crédito)</span>
+</div>
+<span class="font-price-lg text-price-lg text-on-surface tabular-nums" id="panel-total">L 2,310.00</span>
+</div>
+<!-- Input select: Banco receptor -->
+<div class="pt-2">
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="banco-receptor">
+              Banco receptor
+            </label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-lowest border border-surface-variant rounded-lg pl-3 pr-9 py-2.5 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="banco-receptor">
+<option selected="">BAC Credomatic Honduras</option>
+<option>Banco Atlántida</option>
+<option>Banco Ficohsa</option>
+<option>Banpaís</option>
+</select>
+<span class="material-symbols-outlined text-on-surface-variant pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[18px]">expand_more</span>
+</div>
+</div>
+<!-- Monospace input: Número de referencia bancaria -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5" for="referencia-bancaria">
+              Número de referencia bancaria
+            </label>
+<input class="w-full bg-surface-container-lowest border border-surface-variant rounded-lg px-3 py-2.5 font-sku-mono text-sku-mono text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="referencia-bancaria" type="text" value="98451203"/>
+</div>
+<!-- Discreet info box -->
+<div class="flex items-start gap-2.5 p-3 rounded-lg bg-surface-container-low border border-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Al confirmar el depósito se descontará automáticamente el stock en Comayagua · Tienda 01 y se habilitará en Bodega
+            </p>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="pt-4 border-t border-surface-variant flex flex-col sm:flex-row gap-3">
+<button class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-surface-container-lowest border border-surface-variant font-label-lg text-label-lg text-on-surface hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Ver en WhatsApp</span>
+</button>
+<button class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors" id="confirm-deposit-btn" type="button">
+<span>Confirmar depósito</span>
+</button>
+</div>
+</aside>
+</div>
+</main>
+<script>
+    // Segmented control interaction
+    document.querySelectorAll('.segment-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.segment-tab').forEach(t => {
+          t.classList.remove('bg-surface-container-lowest', 'shadow-sm', 'text-on-surface');
+          t.classList.add('text-on-surface-variant');
+          t.setAttribute('aria-selected', 'false');
+        });
+        tab.classList.add('bg-surface-container-lowest', 'shadow-sm', 'text-on-surface');
+        tab.classList.remove('text-on-surface-variant');
+        tab.setAttribute('aria-selected', 'true');
+      });
+    });
+
+    // Sub-filter pills interaction
+    document.querySelectorAll('.filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-on-primary');
+          p.classList.add('bg-surface-container-lowest', 'border', 'border-surface-variant', 'text-on-surface-variant');
+        });
+        pill.classList.add('bg-primary-container', 'text-on-primary');
+        pill.classList.remove('bg-surface-container-lowest', 'border', 'border-surface-variant', 'text-on-surface-variant');
+      });
+    });
+
+    // Order row selection updates the right-hand confirmation panel
+    document.querySelectorAll('.order-row').forEach(row => {
+      row.addEventListener('click', (e) => {
+        if (e.target.closest('button')) return;
+        const folio = row.dataset.folio;
+        const cliente = row.dataset.cliente;
+        const total = row.dataset.total;
+        document.getElementById('panel-title').textContent = `Confirmar Depósito · ${folio}`;
+        document.getElementById('panel-cliente').textContent = cliente;
+        document.getElementById('panel-total').textContent = total;
+      });
+    });
+  </script>
+
+<script>
+(function() {
+  // Connect tabs and PDF icons to View 2 (Inventario 5 Tiendas) and View 5 (Guía y Factura Interna)
+  document.querySelectorAll('button').forEach(btn => {
+    const t = (btn.textContent || '').trim();
+    const title = (btn.getAttribute('title') || btn.getAttribute('aria-label') || '').toLowerCase();
+    if (t.includes('Inventario') || t.includes('Traspasos')) {
+      btn.addEventListener('click', () => {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'LEJAC_NAV', view: 2 }, '*');
+        }
+      });
+    } else if (title.includes('proforma') || title.includes('pdf') || t.includes('picture_as_pdf')) {
+      btn.addEventListener('click', () => {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'LEJAC_NAV', view: 5 }, '*');
+        }
+      });
+    }
+  });
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Variedades Lejac — Catálogo e Inventario Multi-Tienda</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-background": "#191c1e",
+            "on-tertiary-container": "#ffddbf",
+            "outline-variant": "#e4bdbf",
+            "secondary-container": "#77f3ec",
+            "primary-fixed-dim": "#ffb2b8",
+            "on-secondary-fixed": "#00201e",
+            "primary-fixed": "#ffdadb",
+            "inverse-on-surface": "#eff1f3",
+            "surface-container-highest": "#e0e3e5",
+            "surface-container": "#eceef0",
+            "on-surface": "#191c1e",
+            "on-error-container": "#93000a",
+            "primary": "#9d0030",
+            "on-primary-container": "#ffdadc",
+            "tertiary-fixed": "#ffdcbd",
+            "background": "#f7f9fb",
+            "tertiary": "#724200",
+            "on-secondary-container": "#006f6b",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-variant": "#e0e3e5",
+            "on-tertiary-fixed": "#2c1600",
+            "primary-container": "#c71142",
+            "surface-dim": "#d8dadc",
+            "inverse-surface": "#2d3133",
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "inverse-primary": "#ffb2b8",
+            "surface-tint": "#bd023c",
+            "on-secondary": "#ffffff",
+            "secondary-fixed": "#7af6ef",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed-variant": "#00504d",
+            "on-primary-fixed-variant": "#91002c",
+            "surface-container-low": "#f2f4f6",
+            "secondary-fixed-dim": "#5ad9d3",
+            "secondary": "#006a66",
+            "error-container": "#ffdad6",
+            "surface-container-high": "#e6e8ea",
+            "tertiary-fixed-dim": "#ffb86e",
+            "surface-bright": "#f7f9fb",
+            "on-surface-variant": "#5b4041",
+            "tertiary-container": "#935700",
+            "on-tertiary-fixed-variant": "#693c00",
+            "on-primary-fixed": "#40000e",
+            "outline": "#8f6f71",
+            "surface": "#f7f9fb"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "gutter": "1.25rem",
+            "margin": "2rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "price-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "sku-mono": ["JetBrains Mono"],
+            "label-lg": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "price-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Inter"]
+          },
+          "fontSize": {
+            "price-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "sku-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "price-md": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      vertical-align: middle;
+    }
+  </style>
+<link rel="icon" type="image/png" href="../assets/favicon.png"/>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen">
+<!-- TopNavBar (64px) -->
+<header class="sticky top-0 z-40 w-full h-16 bg-surface-container-lowest shadow-sm">
+<div class="flex justify-between items-center w-full max-w-[1440px] mx-auto px-4 md:px-8 h-16 gap-4">
+<div class="flex items-center gap-4 min-w-0">
+<a class="inline-flex items-center gap-2.5 shrink-0 group" href="#" title="Variedades Lejac · Comayagua">
+  <img src="../assets/logo-isotipo.png" alt="Variedades Lejac" class="h-10 w-auto object-contain transition-transform group-hover:scale-105"/>
+  <div class="flex flex-col leading-none">
+    <img src="../assets/logo-nombre.png" alt="Lejac" class="h-5 w-auto object-contain"/>
+    <span class="text-[9.5px] font-bold tracking-[0.18em] text-[#0B7A75] uppercase mt-0.5">Variedades</span>
+  </div>
+</a>
+<div class="hidden md:flex items-center">
+<div class="relative flex items-center">
+  <select aria-label="Seleccionar tienda en Comayagua" class="appearance-none bg-surface-container-low border border-surface-container-highest rounded-lg pl-3 pr-8 py-1.5 font-label-md text-label-md text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary cursor-pointer">
+    <option value="Tienda 01" selected>Comayagua - Tienda 01 Principal</option>
+<option value="Tienda 02">Comayagua - Tienda 02</option>
+<option value="Tienda 03">Comayagua - Tienda 03</option>
+<option value="Tienda 04">Comayagua - Tienda 04</option>
+<option value="Tienda 05">Comayagua - Tienda 05</option>
+  </select>
+  <span class="material-symbols-outlined text-on-surface-variant pointer-events-none absolute right-2 text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Sincronizado · Offline listo</span>
+</div>
+<button aria-label="Notificaciones" class="relative inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm">(3)</span>
+</button>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">SuperAdmin</span>
+</div>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="max-w-[1440px] mx-auto px-4 md:px-8 py-6 space-y-6">
+<!-- Header Bar -->
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Catálogo e Inventario Multi-Tienda</h1>
+<div class="flex flex-wrap items-center gap-3">
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="upload_file">upload_file</span>
+<span>Importar Excel (.xlsx)</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all" type="button">
+<span>+ Nueva referencia</span>
+</button>
+</div>
+</div>
+<!-- Segmented Control Rail & Line Filter Pills -->
+<div class="space-y-4">
+<div class="inline-flex flex-wrap items-center p-1 rounded-xl bg-surface-container-low gap-1">
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" type="button">Pedidos (6)</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md bg-surface-container-lowest text-on-surface shadow-sm" type="button">Inventario 5 Tiendas (1,240)</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" type="button">Traspasos (2)</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" type="button">Clientes (48)</button>
+</div>
+<div class="flex flex-wrap items-center gap-2" id="line-filters">
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-primary-container text-on-primary transition-colors" data-filter="Todas" type="button">Todas (1,240)</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Relojería" type="button">Relojería</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Gafas" type="button">Gafas</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Hogar" type="button">Hogar</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Acero" type="button">Acero</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Juguetes" type="button">Juguetes</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Peluches" type="button">Peluches</button>
+<button class="filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors" data-filter="Bajo stock" type="button">Bajo stock (3)</button>
+</div>
+</div>
+<!-- Main Content Split (66% Left / 34% Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+<!-- Left 66%: Multi-Store Stock Matrix Table -->
+<section class="lg:col-span-8 bg-surface-container-lowest border border-outline-variant/60 rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/60 bg-surface-container-lowest">
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Referencia / Línea</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Ubicación T01</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Tienda 01</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Tienda 02</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Tienda 03</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Tienda 04</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Tienda 05</th>
+<th class="py-3.5 px-3 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Total</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Estado T01</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/40 bg-surface-container-lowest">
+<!-- Row 1 -->
+<tr class="bg-surface-container-lowest cursor-pointer" data-name="Oso de Peluche Clásico 35 cm" data-origin="Comayagua - Tienda 03 (18 uds disponibles)" data-sku="PEL-0001" data-t1="0">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3 min-w-[200px]">
+<img class="w-10 h-10 rounded-lg object-cover bg-surface-container-low border border-outline-variant/40 shrink-0" data-alt="A classic 35cm soft plush teddy bear in warm honey brown fur with a neat satin ribbon, photographed on a clean pure white studio background under bright, even commercial lighting. Minimalist corporate retail catalog aesthetic with crisp edges and soft natural shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8OhmWIa2uHJmyEoyhMGzFLMbcrtCWHb57xsyKcA8SQpz-qkv4R9Ikk2jGbgFt7drKgylimlIjBRrbAxelE8ef2vUf3TaIh5ETNYJcxlY9PoVlN5fAHZbXAxX_ADHe8s6rKY244J-R66Llp44furghu4xY4THDpQSwdHEkwtV-6j3LOYkr7k8mYZy8ul4ZmYbuaSXSeG-73LTlcnxMKRslq-yaRfUnWeZQQiJw3BCivEkQFIytRi3ndHp5YmyX7GA"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">Oso Peluche 35cm</div>
+<div class="font-sku-mono text-sku-mono text-on-surface-variant">PEL-0001</div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3 whitespace-nowrap">
+<span class="inline-flex px-2 py-0.5 rounded bg-surface-container-low font-sku-mono text-sku-mono text-on-surface">C-02-N3</span>
+</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-primary">0</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">6</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">18</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">4</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">7</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-on-surface">35</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container border border-secondary/20 font-label-md text-label-md">Pedir traspaso</span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="bg-surface-container-lowest cursor-pointer" data-name="Reloj Ejecutivo Acero" data-origin="Comayagua - Tienda 05 (12 uds disponibles)" data-sku="REL-0001" data-t1="14">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3 min-w-[200px]">
+<img class="w-10 h-10 rounded-lg object-cover bg-surface-container-low border border-outline-variant/40 shrink-0" data-alt="A sleek executive stainless steel wristwatch with a minimalist silver dial and brushed metal bracelet, centered on a pure white background. High-key commercial product photography with crisp metallic reflections, clean modern corporate catalog aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvwYpL3DdMaMlmYteyIutYoXy0DRLM7-zGPcEPSGtkgWt50LLkUsKylEvlggDxr3Nggry4HwJFLHvB58Azy9cPnkobdp7q8qzbIg6pS659VfQ19dsm3kKp2cYNDdl0cR5TeHtL_SeI8p4T0tdVYLKiY0aGli0tda8zm9_dbbcwA8ua805XtSQj6E-VjNOIGU7NqtJRj4ujCmzopqgJLrB-OtVa-5IH4CleIFOKNH_A3Il4x6bStns74KvrYgQosc4"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">Reloj Ejecutivo Acero</div>
+<div class="font-sku-mono text-sku-mono text-on-surface-variant">REL-0001</div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3 whitespace-nowrap">
+<span class="inline-flex px-2 py-0.5 rounded bg-surface-container-low font-sku-mono text-sku-mono text-on-surface">V-REL-01</span>
+</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">14</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">9</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">11</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">8</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">12</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-on-surface">54</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container/30 text-secondary font-label-md text-label-md">Disponible</span>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="bg-surface-container-lowest cursor-pointer" data-name="Gafas Aviador UV400" data-origin="Comayagua - Tienda 02 (10 uds disponibles)" data-sku="GAF-0001" data-t1="3">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3 min-w-[200px]">
+<img class="w-10 h-10 rounded-lg object-cover bg-surface-container-low border border-outline-variant/40 shrink-0" data-alt="Classic aviator sunglasses with thin gold-tone metal frames and dark UV400 tinted lenses, photographed at a slight angle on a pure white background. Bright, clean studio lighting, minimalist corporate retail catalog style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEufEa-KgRfN0dJ5pf_H3Ot5V0KQaTEsq4btKCyeqraaJeSCGzXlZa3DjLfZt6qu0YPph9qLb8BCWuIwrmdh_xrejMOPuMNbZiFFeJhv72NbSMJQls-0Eyq_KQeKocY0N8QD_RzhXaFMvhMn5AC1JsCchw_-3x6fXJ-eYd0eHuNshcVBCk9SNA_vLuvi_U5y2pRMTg0PjKcQLM9XnGM7yNQEE63TR0qWpBeHWYtznBKwnp_61vmfePU2cmq2omXLM"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">Gafas Aviador UV400</div>
+<div class="font-sku-mono text-sku-mono text-on-surface-variant">GAF-0001</div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3 whitespace-nowrap">
+<span class="inline-flex px-2 py-0.5 rounded bg-surface-container-low font-sku-mono text-sku-mono text-on-surface">V-GAF-03</span>
+</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-tertiary">3</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">10</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">7</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">5</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">9</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-on-surface">34</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-tertiary-fixed text-tertiary font-label-md text-label-md">Pocas uds</span>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="bg-surface-container-lowest cursor-pointer" data-name="Set Recipientes x5" data-origin="Comayagua - Tienda 03 (19 uds disponibles)" data-sku="HOG-0001" data-t1="22">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3 min-w-[200px]">
+<img class="w-10 h-10 rounded-lg object-cover bg-surface-container-low border border-outline-variant/40 shrink-0" data-alt="A neat set of five clear airtight kitchen food storage containers with clean white lids stacked together, photographed on a pure white studio background. Crisp modern commercial product photography with soft daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ8Xq4xe2AHS4I_NEMgJ0HfuzGQp59uHpc20nuuSE01bRcO3vJLXW9gpUf3juLoJwoWQ4fAZDl_K_tzQjtqFO0wZghUWW6KtaiKpIts90liXR8tvp_wceANxbWKLFm4s1JLf0haMFsqmxpXvwsxFSbEn1q0tSfM5e25AHnkofQsTD_xn3tvvXVIwgQpAzrNx7JHx3E_pVOO_pLFSlB_-yoMhlZ3NFbIs4k_kkcsTY8i4FWeTZn_MdDxx9NOKnT5TM"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">Set Recipientes x5</div>
+<div class="font-sku-mono text-sku-mono text-on-surface-variant">HOG-0001</div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3 whitespace-nowrap">
+<span class="inline-flex px-2 py-0.5 rounded bg-surface-container-low font-sku-mono text-sku-mono text-on-surface">A-01-N2</span>
+</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">22</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">15</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">19</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">12</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">16</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-on-surface">84</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container/30 text-secondary font-label-md text-label-md">Disponible</span>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="bg-surface-container-lowest cursor-pointer" data-name="Carro Control Remoto" data-origin="Comayagua - Tienda 03 (14 uds disponibles)" data-sku="JUG-0001" data-t1="11">
+<td class="py-3.5 px-4">
+<div class="flex items-center gap-3 min-w-[200px]">
+<img class="w-10 h-10 rounded-lg object-cover bg-surface-container-low border border-outline-variant/40 shrink-0" data-alt="A modern sporty red remote control toy car with black rubber tires, photographed on a pure white studio background under bright even lighting. Clean minimalist retail catalog product photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtIjPpGiOVmgTDAiLba2n5uZ6C_Rn_i_Rzd4_UiJduIN6215xJSDklgBcp2xw2MKb8PEV1S2rqx1vHz6kQk8KnDf8FLaoDT6StESNE2RVoC_Amv2qK3T5CpUsEbc6TgEqia1piZt0_5gmeaELYOI9-rGCztjalQLh-IXR9_53aKsSIyBYXSxzsqZdJSHJBzv-kZ7STanlIj2p2inE5BCrtelDxeyFQqTjaVsVa4VCshIGH6w_TSIuIuQ5xJKLnyx0"/>
+<div class="min-w-0">
+<div class="font-label-lg text-label-lg text-on-surface truncate">Carro Control Remoto</div>
+<div class="font-sku-mono text-sku-mono text-on-surface-variant">JUG-0001</div>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3 whitespace-nowrap">
+<span class="inline-flex px-2 py-0.5 rounded bg-surface-container-low font-sku-mono text-sku-mono text-on-surface">B-04-N1</span>
+</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">11</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">8</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">14</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">6</td>
+<td class="py-3.5 px-3 text-right font-body-md text-body-md text-on-surface">10</td>
+<td class="py-3.5 px-3 text-right font-label-lg text-label-lg text-on-surface">49</td>
+<td class="py-3.5 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-full bg-secondary-container/30 text-secondary font-label-md text-label-md">Disponible</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Right 34%: Inter-store Transfer Card -->
+<aside class="lg:col-span-4 bg-surface-container-lowest border border-outline-variant/60 rounded-xl shadow-sm p-6 space-y-5">
+<div class="flex items-center justify-between gap-2 pb-3 border-b border-outline-variant/40">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Solicitar Traspaso entre Tiendas</h2>
+<span class="material-symbols-outlined text-secondary" data-icon="swap_horiz">swap_horiz</span>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-low border border-outline-variant/40">
+<p class="font-label-lg text-label-lg text-on-surface" id="selected-product-label">PEL-0001 · Oso de Peluche Clásico 35 cm (0 uds en Tienda 01)</p>
+</div>
+<form class="space-y-4" id="transfer-form">
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="origin-store">Tienda origen con existencia</label>
+<select class="w-full rounded-lg border border-outline-variant/60 bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="origin-store">
+<option selected="">Comayagua - Tienda 03 (18 uds disponibles)</option>
+<option>Comayagua - Tienda 05 (7 uds disponibles)</option>
+<option>Comayagua - Tienda 02 (6 uds disponibles)</option>
+<option>Comayagua - Tienda 04 (4 uds disponibles)</option>
+</select>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="dest-store">Tienda destino</label>
+<input class="w-full rounded-lg border border-outline-variant/60 bg-surface-container-low px-3 py-2.5 font-body-md text-body-md text-on-surface focus:outline-none" id="dest-store" readonly="" type="text" value="Comayagua - Tienda 01 Principal"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-on-surface-variant" for="transfer-qty">Cantidad</label>
+<input class="w-full rounded-lg border border-outline-variant/60 bg-surface-container-lowest px-3 py-2.5 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-secondary" id="transfer-qty" type="text" value="8 unidades"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Abastecimiento rápido entre tiendas de Comayagua</p>
+<div class="hidden p-3 rounded-lg bg-secondary-container/40 text-on-secondary-container font-label-md text-label-md" id="transfer-feedback">
+            Solicitud de traspaso enviada correctamente.
+          </div>
+<div class="flex items-center gap-3 pt-2">
+<button class="flex-1 px-4 py-2.5 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface font-label-lg text-label-lg hover:bg-surface-container-low active:scale-95 transition-all" type="button">Ver kardex</button>
+<button class="flex-1 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary active:scale-95 transition-all" type="submit">Solicitar traspaso</button>
+</div>
+</form>
+</aside>
+</div>
+</main>
+<script>
+    (function () {
+      const filterButtons = document.querySelectorAll('.filter-pill');
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach((b) => {
+            b.className = 'filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-surface-container-lowest border border-outline-variant/60 text-on-surface-variant hover:text-on-surface transition-colors';
+          });
+          btn.className = 'filter-pill px-3.5 py-1.5 rounded-full font-label-md text-label-md bg-primary-container text-on-primary transition-colors';
+        });
+      });
+
+      const rows = document.querySelectorAll('tbody tr[data-sku]');
+      const selectedLabel = document.getElementById('selected-product-label');
+      const originSelect = document.getElementById('origin-store');
+
+      rows.forEach((row) => {
+        row.addEventListener('click', () => {
+          const sku = row.getAttribute('data-sku');
+          const name = row.getAttribute('data-name');
+          const t1 = row.getAttribute('data-t1');
+          const origin = row.getAttribute('data-origin');
+          selectedLabel.textContent = `${sku} · ${name} (${t1} uds en Tienda 01)`;
+          if (originSelect && origin) {
+            originSelect.options[0].textContent = origin;
+            originSelect.selectedIndex = 0;
+          }
+        });
+      });
+
+      const form = document.getElementById('transfer-form');
+      const feedback = document.getElementById('transfer-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+          setTimeout(() => {
+            feedback.classList.add('hidden');
+          }, 3000);
+        });
+      }
+    })();
+  </script>
+
+<script>
+(function() {
+  // Connect Segmented Control tab "Pedidos (6)" to View 3
+  document.querySelectorAll('button').forEach(btn => {
+    const t = btn.textContent.trim();
+    if (t.startsWith('Pedidos (')) {
+      btn.addEventListener('click', () => {
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage({ type: 'LEJAC_NAV', view: 3 }, '*');
+        }
+      });
+    }
+  });
+})();
+</script>
+
+</body></html>
